@@ -1,7 +1,6 @@
 name: Feature request
 description: Suggest an improvement to one of the NetLicensing clients
 title: "[Feature]: "
-labels: ["enhancement"]
 body:
   - type: dropdown
     id: client
